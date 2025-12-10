@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            *{
+                padding: 0;
+                margin: 0;  
+            }
+            body{
+                width:100svw;
+                background-color: #cdffd6
+            }
+        header{
+            width: 100%;         
+            
+            display: flex;
+            flex-direction: column;
+            z-index: 1000;
+            margin-bottom: 2;
+        }
+        .drapeau{
+            background:linear-gradient(to left,yellow,red,green);         
+            padding: 20px;
+            width: 100%;
+            position: fixed;
+        }
+        a{
+            text-decoration:  none;
+            font-size: 20px;
+        }
+        nav{
+            background-color: #fff;
+        }
+        ul{
+            box-shadow: ;
+            background-color: #fff;
+            position: fixed;
+            width: 100%;
+            list-style:  none;
+            padding: 20px;
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+        }
+
+        .section2{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            height: 400px;
+            width: 80%;
+            max-width: 400px;
+            background-color: hsla(150, 82%, 46%, 0.541);
+            box-shadow:  10px 10px rgba(116, 164, 228, 0.8);
+            border-radius: 5px;
+            display: flex;
+            padding: 20px;
+            flex-direction: column;
+            text-align: center;
+        }
+        .card:hover{
+            transform: scle(1.05) translateY(-5px);
+            transition: all .7s;
+        }
+       .image{
+            width: 150px; 
+            height: 150px;
+            border-radius: 50%;
+            background-color: aliceblue;
+            margin: 20px auto;
+            background-size: cover;
+            background-image: url(icon.png)
+        }
+        img{
+            background-size:cover;
+        }
+         .pied_page{
+            text-align: center;
+            background-color: rgb(13, 103, 34);
+            padding: 20px 10px; 
+            margin-top: 53px;
+        }
+        .copy{
+            font-size: 18px; 
+            color: aliceblue;
+        }
+        .copyright{
+            color: blue;
+        }
+        .email{
+            font-weight:900;
+        } 
+         .carousel{
+       
+            margin: 100px auto;
+            width: 80%;
+            display: flex;
+            overflow-x: auto;
+            z-index: -200;
+            gap: 1em;
+        }
+        .carousel::-webkit-scrollbar{
+            display: none;
+        }
+        .group{
+            margin-top: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: .9em;
+            animation: spin 15s infinite linear;
+            z-index: -200;
+            padding-right:.1em;
+        }
+        .card1{
+            flex: 0 0 5em;
+            height: 200px;
+            padding: 1em;
+            background-color: aqua;
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-size: 2rem;
+            border-radius: .2em;
+            text-align: center;
+            align-content: center;
+            z-index: -200;
+            width: 100px;
+            background-image: url(icon.png);
+        }
+        @keyframes spin{
+            from{translate: 0;}
+            to{translate: -100%;}
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="drapeau">
+
+        </div>
+        <nav>
+            <ul class="ul">
+                <li class="li">
+                    <a href="" class="link">Accueil</a>
+                </li>
+                <li class="li">
+                    <a class="link">A propos</a>
+                </li>
+                <li class="li">
+                    <a class="link" href="">Services</a>
+               </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <div class="carousel">
+        <div class="group">
+            <div class="card1">1</div>
+            <div class="card1">2</div>
+            <div class="card1">3</div>
+            <div class="card1">4</div>
+            <div class="card1">5</div>
+        </div>
+          <div class="group" aria-hidden class="group">
+            <div class="card1">1</div>
+            <div class="card1">2</div>
+            <div class="card1">3</div>
+            <div class="card1">4</div>
+            <div class="card1">5</div>
+        </div>
+    </div>
+     <section class="section2">
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+             <div class="image">
+                 <img src="" alt="">
+             </div>
+             <p>nom cadidat</p>
+             <h2>nom_partie</h2>
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+         </article>
+         <article class="card">
+                <div class="image">
+                   <img src="" alt="">
+                </div>
+                <p>nom cadidat</p>
+                <h2>nom_partie</h2>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Accusamus, distinctio inventore? Incidunt rerum omnis recusandae reiciendis nobis labore facilis consequuntur optio tempora.
+                Ea temporibus maiores quia ut, tempore suscipit quisquam?
+            </article>
+            <article class="card">
+                <div class="image">
+                   <img src="" alt="">
+                </div>
+                <p>nom cadidat</p>
+                <h2>nom_partie</h2>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, delectus? Quisquam commodi cum, ad consequuntur facilis illum maxime exercitationem aliquid veritatis id sapiente numquam aut, unde labore deleniti officia in!
+            </article>
+        </section>
+    </main>
+      <footer class="pied_page">
+        <p class="copy">
+           elcam cameroun session 2025-2026
+        </p>
+        <P class="email"><address> www.elecam.org</address></P>
+        <p class="copyright">copyright ©</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+   
+}
+
+.container{
+    padding: 150px;
+    background-color: rgb(57, 15, 196);
+    text-align: center;
+    font-size: 70px;
+    font-weight: 700;
+    color: aliceblue;
+
+}
+
+
+.main{
+    width: 100svw;
+    border-radius: 10px;
+}
+label{
+    font-size: 27px;
+}
+
+.titre h2{
+    padding-bottom: 30px;
+    font-size: 50px;
+}
+input{
+    border-radius: 5px;
+    margin: 10px 0;
+    margin-bottom: 30px;
+    padding: 20px;
+    font-size: 20px;
+}
+button{
+    margin-bottom: 10px;
+    padding: 15px;
+    margin-top: 30px;
+    margin:  40 0px;
+    border-radius: 10px;
+    border: none;
+    font-size: 30px;
+    font-weight: 700;
+}
+.confirmb{
+    background-color: blue;
+}
+.form{
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: aliceblue;
+}
+.google{
+    background-color: rgb(204, 212, 225);
+}
+.all{
+    text-align: center;
+        margin-top: 20px;
+        font-size: 30px;
+        color: gray;
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
+/* .logo{
+    height: 30px;
+    background-color: blue;
+} */
+ @media  screen and (min-width:720px) {
+    input{
+        padding: 20px;
+
+    }
+    form{
+        padding: 50px;
+        
+    }
+    button{
+        padding: 30px;
+    }
+ }
+ @media screen and (min-width:1280px) {
+    body{
+        background: linear-gradient(to bottom right ,cyan,blue,purple,purple);
+    }
+    .main{
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: center;
+        height: 100svh;
+        box-sizing: border-box;
+        padding: 40px;
+        border-radius: 10px;
+    
+    }
+    .container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 40%;
+        height: auto;
+        color: aliceblue;
+        font-size: 130px;
+        font-weight: 900;
+    }
+    form{
+
+       background-color: #fff;
+        width: 50%;
+        height: 100%;
+        
+    }
+    input{
+        pa
+        padding-right: 70px;
+        margin: 0;
+    }
+
+
+    
+ }

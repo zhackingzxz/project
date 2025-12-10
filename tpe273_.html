@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>   
+         body{
+            height: 100svh;
+        }
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+         .header{
+            height: auto; 
+            padding: 10px 0; 
+            display: flex;
+            flex-direction: column; 
+            justify-content: space-between;
+           align-items: center;
+            background: linear-gradient(to left , red,green)
+            
+        }
+        .main{
+            padding: 30px 20px; 
+        }
+        
+        .devia{
+            margin: 20px;
+            color: aliceblue;
+            font-size: 50px; 
+            margin-bottom: 20px; 
+            margin-left:0;         }
+        .ul{
+            display: flex;
+            padding: 0;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .link,.li{
+            text-decoration: none;
+            color: aliceblue;
+            font-size: 18px;
+            list-style: none;
+            margin: 5px 10px; 
+        
+        }
+        .link{
+            transition: 1s;
+        }
+        a:over{
+            cursor: pointer;
+            color: rgb(182, 215, 30);
+        }
+        .section1{
+            padding: 30px 20px;
+            text-align: center; 
+            align-items: center;
+            font-size: 20px;
+            margin-bottom: 40px;
+        }
+        .section1 p {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .buttons{
+            display: flex;
+            flex-direction: column; 
+            margin-top: 30px;
+            gap: 20px;
+            align-items: center;
+        }
+        .btn{
+            background-color:green ;
+            padding: 15px 30px;
+            color: aliceblue;
+            border-radius: 10px;
+            font-size: 18px;
+            border: none;
+            transition: all .3s;
+            width: 80%;
+            max-width: 300px;
+        }
+        .btn:hover{
+            color: rgb(205, 229, 50);
+            transform: scale(1.05); 
+           box-shadow: 5px 10px rgb(37, 198, 112);
+        }
+        .section2{
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            width: 90%;
+            max-width: 400px;
+            height: auto; 
+            background-color: hsla(150, 82%, 46%, 0.541);
+            box-shadow:  10px 10px rgba(116, 164, 228, 0.8);
+            border-radius: 5px;
+            display: flex;
+            padding: 20px;
+            flex-direction: column;
+            text-align: center;
+        }
+        .card:hover{
+            transform: scle(1.05) translateY(-5px);
+            transition: all .7s;
+        }
+        .pied_page{
+            text-align: center;
+            background-color: rgb(43, 226, 86);
+            padding: 20px 10px; 
+            margin-top: 53px;
+        }
+        .copy{
+            font-size: 18px; 
+            color: aliceblue;
+        }
+        .copyright{
+            color: blue;
+        }
+        .email{
+            font-weght: 900;
+        }
+        .image{
+            width: 150px; 
+            height: 150px;
+            border-radius: 50%;
+            background-color: aliceblue;
+            margin: 20px auto;/
+        }
+        img{
+            background-size: cover;
+        }
+
+  
+az
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1 class="devia">Elecam</h1>
+        <NAV>
+            <ul class="ul">
+                <li class="li">
+                    <a href="" class="link">Accueil</a>
+                </li>
+                <li class="li">
+                    <a class="link">A propos</a>
+                </li>
+                <li class="li">
+                    <a class="link" href="">Services</a>
+               </li>
+            </ul>
+        </NAV>
+    </header>
+    <main class="main">
+        <section class="section1">
+            <p>
+   bienvenue sur la page de presentation des candidats au elction 
+            </p>
+            <div class="buttons">
+                <button class="btn">EN SAVOIR PLUS</button>
+                <button class="btn">Aller voter &rightarrow;</button>
+            </div>
+        </section>
+        <section class="section2">
+            <article class="card">
+               <div class="image">
+                   <img src="" alt="">
+                </div>
+                <p>nom cadidat</p>
+                <h2>nom_partie</h2>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Laudantium eligendi rerum nam eaque unde odio dicta exercitationem accusantium quae, quam labore. Nam, quos?
+                Itaque perspiciatis blanditiis adipisci ullam nobis cum.
+            </article>
+            <article class="card">
+                <div cass="image">
+                    <img src="" alt="">
+                </div>
+                <p>nom cadidat</p>
+                <h2>nom_partie</h2>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Numquam accusantium accusamus beatae et asperiores incidunt dicta veniam soluta delectus repellat fugit ea id aliquid doloremque sequi quas, aperiam temporibus rem?
+            </article>
+            <article class="card">
+                <div class="image">
+                   <img src="" alt="">
+                </div>
+                <p>nom cadidat</p>
+                <h2>nom_partie</h2>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Accusamus, distinctio inventore? Incidunt rerum omnis recusandae reiciendis nobis labore facilis consequuntur optio tempora.
+                Ea temporibus maiores quia ut, tempore suscipit quisquam?
+            </article>
+            <article class="card">
+                <div class="image">
+                   <img src="" alt="">
+                </div>
+                <p>nom cadidat</p>
+                <h2>nom_partie</h2>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, delectus? Quisquam commodi cum, ad consequuntur facilis illum maxime exercitationem aliquid veritatis id sapiente numquam aut, unde labore deleniti officia in!
+            </article>
+        </section>
+    </main>
+    <footer class="pied_page">
+        <p class="copy">
+           elcam cameroun session 2025-2026
+        </p>
+        <P class="email"><address> www.elecam.org</address></P>
+        <p class="copyright">copyright ©</p>
+    </footer>
+</body>
+</html>
